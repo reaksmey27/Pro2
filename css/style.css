@@ -691,20 +691,19 @@ h2 {
     display: flex;
     align-items: center;
     gap: 24px;
-    margin-bottom: 10px;
     padding: 8px;
     border-radius: 8px;
 }
 
 .bg-icon {
-    padding: 8px;
+    padding: 4px;
     background-color: #c7dff9;
     border-radius: 8px;
     color: #1e90ff;
 }
 
 .new-icon {
-    font-size: 28px;
+    font-size: 20px;
     color: #ff4d4d;
     background-color: rgb(247, 220, 220); 
 }
@@ -719,6 +718,5 @@ h2 {
 }
 
 .reminder-date {
-    font-size: 0.85em;
     color: #555;
 }
